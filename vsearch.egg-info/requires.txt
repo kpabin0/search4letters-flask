@@ -1,0 +1,4 @@
+
+[dev]
+flask
+mysql-connector-python

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+version = "1.0"
+name = "vsearch"
+authors = [{name = "kpabin"}]
+description = "A simple letter search tool"
+readme = "README.md"
+
+
+[project.optional-dependencies]
+dev = [
+    "flask",
+    "mysql-connector-python",
+]

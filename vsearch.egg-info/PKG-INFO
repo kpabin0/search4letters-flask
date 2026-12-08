@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: vsearch
+Version: 1.0
+Summary: A simple letter search tool
+Author: kpabin
+Description-Content-Type: text/markdown
+Provides-Extra: dev
+Requires-Dist: flask; extra == "dev"
+Requires-Dist: mysql-connector-python; extra == "dev"
+
+Need to create a .toml file that has all the dependencies for this project so that we can recreate this in any device.
+what are needed:
+- flask
+- mysql driver
